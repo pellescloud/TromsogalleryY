@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Custom Curations | TROMSØ GALLERY</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary": "#ffffff",
+              "error": "#ba1a1a",
+              "secondary-container": "#e2e3df",
+              "surface-container": "#eceef0",
+              "inverse-on-surface": "#eff1f3",
+              "on-primary-container": "#79849d",
+              "on-tertiary-fixed-variant": "#004d64",
+              "on-tertiary-fixed": "#001f2a",
+              "surface-bright": "#f7f9fb",
+              "inverse-surface": "#2d3133",
+              "tertiary-fixed": "#bde9ff",
+              "tertiary-fixed-dim": "#93cfeb",
+              "error-container": "#ffdad6",
+              "surface-container-lowest": "#ffffff",
+              "on-primary-fixed": "#101b30",
+              "primary-container": "#101b30",
+              "inverse-primary": "#bbc6e2",
+              "on-surface": "#191c1e",
+              "outline": "#74777d",
+              "on-secondary-container": "#636562",
+              "on-secondary": "#ffffff",
+              "on-error": "#ffffff",
+              "on-primary-fixed-variant": "#3c475d",
+              "surface-container-low": "#f2f4f6",
+              "surface-dim": "#d8dadc",
+              "secondary-fixed-dim": "#c6c7c3",
+              "primary-fixed": "#d7e2ff",
+              "surface-variant": "#e0e3e5",
+              "background": "#f7f9fb",
+              "secondary": "#5d5f5c",
+              "secondary-fixed": "#e2e3df",
+              "tertiary-container": "#001f2a",
+              "outline-variant": "#c4c6cc",
+              "primary-fixed-dim": "#bbc6e2",
+              "surface-tint": "#545e76",
+              "on-background": "#191c1e",
+              "surface": "#f7f9fb",
+              "on-secondary-fixed-variant": "#454745",
+              "tertiary": "#000000",
+              "on-primary": "#ffffff",
+              "surface-container-highest": "#e0e3e5",
+              "on-surface-variant": "#44474c",
+              "on-tertiary-container": "#4f8ba5",
+              "primary": "#000000",
+              "surface-container-high": "#e6e8ea",
+              "on-secondary-fixed": "#1a1c1a",
+              "on-error-container": "#93000a"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl">
+<div class="flex justify-between items-center w-full px-12 py-6 max-w-[1920px] mx-auto">
+<div class="text-xl font-light tracking-[0.2em] text-black dark:text-white">TROMSØ GALLERY</div>
+<div class="hidden md:flex gap-10 items-center font-['Inter'] tracking-[0.1em] text-sm uppercase">
+<a class="text-slate-400 dark:text-slate-500 hover:text-black dark:hover:text-white transition-colors" href="#">Gallery</a>
+<a class="text-slate-400 dark:text-slate-500 hover:text-black dark:hover:text-white transition-colors" href="#">Shop</a>
+<a class="text-black dark:text-white border-b border-black dark:border-white pb-1" href="#">Custom</a>
+<a class="text-slate-400 dark:text-slate-500 hover:text-black dark:hover:text-white transition-colors" href="#">About</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="hover:opacity-70 transition-opacity duration-300">
+<span class="material-symbols-outlined text-black dark:text-white" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<button class="hover:opacity-70 transition-opacity duration-300">
+<span class="material-symbols-outlined text-black dark:text-white" data-icon="person">person</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-6 md:px-12 max-w-[1920px] mx-auto">
+<!-- Header Section -->
+<header class="mb-20">
+<h1 class="text-5xl md:text-7xl font-light tracking-tight text-primary mb-4">Custom Curations</h1>
+<p class="text-lg md:text-xl text-on-surface-variant max-w-2xl font-light leading-relaxed">
+            Upload your Arctic memories. Transform your personal perspectives into museum-quality prints, framed in sustainable materials.
+        </p>
+</header>
+<!-- Customizer Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<!-- Left: Preview Canvas -->
+<div class="lg:col-span-7 xl:col-span-8 flex flex-col gap-8">
+<div class="aspect-[4/5] md:aspect-video bg-surface-container-low rounded-lg relative overflow-hidden flex items-center justify-center p-8 md:p-16 border border-outline-variant/10 shadow-[0_40px_100px_-20px_rgba(0,0,0,0.05)]">
+<!-- Placeholder/Upload State -->
+<div class="relative w-full h-full flex items-center justify-center">
+<!-- Frame Preview (Natural Wood) -->
+<div class="absolute inset-0 border-[24px] border-[#e8d5c4] shadow-inner pointer-events-none z-10 transition-all duration-500"></div>
+<!-- Content Area -->
+<div class="w-full h-full bg-white relative overflow-hidden flex flex-col items-center justify-center text-center p-12">
+<img class="absolute inset-0 w-full h-full object-cover opacity-20 grayscale" data-alt="high resolution black and white photograph of a lone arctic fox in a vast snowscape, minimalist composition" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHB5ILjC0mpytuIB2M1wJ3LCt79LAdrZutQGWxjDG_P2V-U9Yqjb5vc8JmZNAW5m8ggMRtrykrgFJgRTTDDf9x__ACA8sm29D_uNNdgz-U7Wxj18C-UOJxfRYyAmGT-dTYcgVaf49vJN8ye7uNPrzSPl_-ql4N5gpLICntuUWFSlohkB4HvWa0vRa91t_Zzjq8tXInS8bho5HFvrCg-KgRAdMAIAvoamhNRBfmCv9Y0NGJKzzTZyN_zd9d1hNEjSiJrqPEAFji9b-d"/>
+<div class="relative z-20 flex flex-col items-center">
+<span class="material-symbols-outlined text-4xl mb-6 text-on-surface-variant/40" data-icon="cloud_upload">cloud_upload</span>
+<h3 class="text-xl font-medium text-on-surface mb-2">Drop image here</h3>
+<p class="text-sm text-on-surface-variant mb-8">High resolution JPEG or TIFF (Max 50MB)</p>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-md text-sm tracking-wide hover:opacity-90 transition-all">Select from device</button>
+</div>
+<!-- Cropping Tool Interface Overlay (Simulated) -->
+<div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex items-center gap-4 bg-white/90 backdrop-blur-md px-6 py-3 rounded-full shadow-lg border border-outline-variant/10 z-30">
+<button class="hover:text-primary-container transition-colors"><span class="material-symbols-outlined text-xl" data-icon="zoom_in">zoom_in</span></button>
+<div class="w-px h-4 bg-outline-variant/30"></div>
+<button class="hover:text-primary-container transition-colors"><span class="material-symbols-outlined text-xl" data-icon="zoom_out">zoom_out</span></button>
+<div class="w-px h-4 bg-outline-variant/30"></div>
+<button class="hover:text-primary-container transition-colors"><span class="material-symbols-outlined text-xl" data-icon="crop">crop</span></button>
+<div class="w-px h-4 bg-outline-variant/30"></div>
+<button class="hover:text-primary-container transition-colors"><span class="material-symbols-outlined text-xl" data-icon="rotate_right">rotate_right</span></button>
+</div>
+</div>
+</div>
+</div>
+<!-- Metadata Hint -->
+<div class="flex justify-between items-center px-2">
+<div class="flex gap-4">
+<div class="bg-white/60 backdrop-blur px-3 py-1 rounded-full border border-outline-variant/10">
+<span class="text-[10px] uppercase tracking-widest text-on-surface-variant font-medium">Aspect Ratio: 4:5</span>
+</div>
+<div class="bg-white/60 backdrop-blur px-3 py-1 rounded-full border border-outline-variant/10">
+<span class="text-[10px] uppercase tracking-widest text-on-surface-variant font-medium">Resolution: Optimal</span>
+</div>
+</div>
+<span class="text-[10px] uppercase tracking-widest text-on-surface-variant">Live Preview (Scale 1:10)</span>
+</div>
+</div>
+<!-- Right: Controls Sidebar -->
+<div class="lg:col-span-5 xl:col-span-4 flex flex-col gap-12 sticky top-32">
+<!-- Section: Frame Type -->
+<section>
+<label class="block text-[10px] uppercase tracking-[0.2em] font-bold text-on-surface-variant mb-6">Frame Material</label>
+<div class="grid grid-cols-1 gap-3">
+<button class="flex items-center justify-between p-5 rounded-lg border-2 border-primary bg-white text-left transition-all group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-[#e8d5c4] shadow-sm"></div>
+<div>
+<p class="text-sm font-medium">Natural Wood</p>
+<p class="text-xs text-on-surface-variant">FSC Certified Oak</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary" data-icon="check_circle" style="font-variation-settings: 'FILL' 0, 'wght' 200;">check_circle</span>
+</button>
+<button class="flex items-center justify-between p-5 rounded-lg border border-outline-variant/30 bg-white/50 text-left hover:border-outline-variant transition-all group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-slate-900 shadow-sm border border-white/10"></div>
+<div>
+<p class="text-sm font-medium">Black Aluminum</p>
+<p class="text-xs text-on-surface-variant">Anodized Matte Finish</p>
+</div>
+</div>
+</button>
+<button class="flex items-center justify-between p-5 rounded-lg border border-outline-variant/30 bg-white/50 text-left hover:border-outline-variant transition-all group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-white shadow-sm border border-outline-variant/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-300 text-xl" data-icon="close">close</span>
+</div>
+<div>
+<p class="text-sm font-medium">No Frame</p>
+<p class="text-xs text-on-surface-variant">Edge-to-Edge Print</p>
+</div>
+</div>
+</button>
+</div>
+</section>
+<!-- Section: Dimensions -->
+<section>
+<label class="block text-[10px] uppercase tracking-[0.2em] font-bold text-on-surface-variant mb-6">Print Size</label>
+<div class="grid grid-cols-3 gap-3">
+<button class="py-4 border border-outline-variant/30 rounded-lg text-xs font-medium bg-white hover:border-primary transition-all">30x40 cm</button>
+<button class="py-4 border-2 border-primary rounded-lg text-xs font-medium bg-white">50x70 cm</button>
+<button class="py-4 border border-outline-variant/30 rounded-lg text-xs font-medium bg-white hover:border-primary transition-all">70x100 cm</button>
+</div>
+</section>
+<!-- Section: Summary & Action -->
+<div class="mt-8 pt-8 border-t border-outline-variant/20">
+<div class="flex justify-between items-end mb-8">
+<div>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant mb-1">Total Investment</p>
+<p class="text-3xl font-light tracking-tight text-primary">€245.00</p>
+</div>
+<p class="text-xs text-on-surface-variant font-light italic">Shipping: Tromsø → Global</p>
+</div>
+<button class="w-full bg-primary text-on-primary py-6 rounded-lg text-sm font-medium tracking-[0.15em] uppercase hover:bg-primary-container transition-all active:scale-[0.98] flex items-center justify-center gap-3">
+                    Order Custom Print
+                    <span class="material-symbols-outlined text-lg" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<div class="mt-6 flex items-center justify-center gap-6 opacity-40">
+<span class="material-symbols-outlined text-xl" data-icon="verified">verified</span>
+<span class="material-symbols-outlined text-xl" data-icon="eco">eco</span>
+<span class="material-symbols-outlined text-xl" data-icon="local_shipping">local_shipping</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- SideNavBar (Cart Overlay Simulation) -->
+<aside class="fixed right-0 top-0 h-full w-96 z-[60] bg-white dark:bg-slate-950 translate-x-full shadow-[-40px_0_40px_rgba(0,0,0,0.04)] border-l border-slate-100/10 transition-transform duration-500 ease-out">
+<div class="flex flex-col h-full p-10">
+<div class="mb-12">
+<div class="text-lg font-bold tracking-tighter mb-1">Your Selection</div>
+<div class="text-[10px] uppercase tracking-widest text-slate-400">Arctic Curations</div>
+</div>
+<nav class="flex flex-col gap-6 flex-grow">
+<div class="flex items-center gap-4 text-black font-medium">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+<span class="font-['Inter'] tracking-wider text-xs">Cart</span>
+</div>
+<div class="flex items-center gap-4 text-slate-400">
+<span class="material-symbols-outlined" data-icon="list_alt">list_alt</span>
+<span class="font-['Inter'] tracking-wider text-xs">Summary</span>
+</div>
+<div class="flex items-center gap-4 text-slate-400">
+<span class="material-symbols-outlined" data-icon="local_shipping">local_shipping</span>
+<span class="font-['Inter'] tracking-wider text-xs">Shipping</span>
+</div>
+<div class="flex items-center gap-4 text-slate-400">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span class="font-['Inter'] tracking-wider text-xs">Payment</span>
+</div>
+</nav>
+<button class="mt-auto w-full bg-primary text-on-primary py-4 rounded-md text-xs font-bold tracking-widest uppercase">
+            Proceed to Checkout
+        </button>
+</div>
+</aside>
+<!-- Footer -->
+<footer class="w-full mt-24 bg-slate-50 dark:bg-slate-900 pt-24 pb-12">
+<div class="max-w-[1920px] mx-auto px-12 flex flex-col items-center gap-8">
+<div class="text-sm font-black tracking-widest uppercase text-slate-900 dark:text-slate-100">TROMSØ GALLERY</div>
+<div class="flex gap-10">
+<a class="text-slate-500 dark:text-slate-400 hover:text-black dark:hover:text-white underline decoration-from-font underline-offset-4 font-['Inter'] text-[0.6875rem] tracking-[0.05em]" href="#">Privacy</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-black dark:hover:text-white underline decoration-from-font underline-offset-4 font-['Inter'] text-[0.6875rem] tracking-[0.05em]" href="#">Terms</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-black dark:hover:text-white underline decoration-from-font underline-offset-4 font-['Inter'] text-[0.6875rem] tracking-[0.05em]" href="#">Shipping Info</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-black dark:hover:text-white underline decoration-from-font underline-offset-4 font-['Inter'] text-[0.6875rem] tracking-[0.05em]" href="#">Wholesale</a>
+</div>
+<p class="text-slate-500 dark:text-slate-400 font-['Inter'] text-[0.6875rem] tracking-[0.05em] leading-relaxed text-center">
+            © 2024 TROMSØ GALLERY. PHOTOGRAPHY FROM THE EDGE OF THE WORLD.
+        </p>
+</div>
+</footer>
+</body></html>

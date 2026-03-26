@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shop | TROMSØ GALLERY</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary": "#ffffff",
+              "error": "#ba1a1a",
+              "secondary-container": "#e2e3df",
+              "surface-container": "#eceef0",
+              "inverse-on-surface": "#eff1f3",
+              "on-primary-container": "#79849d",
+              "on-tertiary-fixed-variant": "#004d64",
+              "on-tertiary-fixed": "#001f2a",
+              "surface-bright": "#f7f9fb",
+              "inverse-surface": "#2d3133",
+              "tertiary-fixed": "#bde9ff",
+              "tertiary-fixed-dim": "#93cfeb",
+              "error-container": "#ffdad6",
+              "surface-container-lowest": "#ffffff",
+              "on-primary-fixed": "#101b30",
+              "primary-container": "#101b30",
+              "inverse-primary": "#bbc6e2",
+              "on-surface": "#191c1e",
+              "outline": "#74777d",
+              "on-secondary-container": "#636562",
+              "on-secondary": "#ffffff",
+              "on-error": "#ffffff",
+              "on-primary-fixed-variant": "#3c475d",
+              "surface-container-low": "#f2f4f6",
+              "surface-dim": "#d8dadc",
+              "secondary-fixed-dim": "#c6c7c3",
+              "primary-fixed": "#d7e2ff",
+              "surface-variant": "#e0e3e5",
+              "background": "#f7f9fb",
+              "secondary": "#5d5f5c",
+              "secondary-fixed": "#e2e3df",
+              "tertiary-container": "#001f2a",
+              "outline-variant": "#c4c6cc",
+              "primary-fixed-dim": "#bbc6e2",
+              "surface-tint": "#545e76",
+              "on-background": "#191c1e",
+              "surface": "#f7f9fb",
+              "on-secondary-fixed-variant": "#454745",
+              "tertiary": "#000000",
+              "on-primary": "#ffffff",
+              "surface-container-highest": "#e0e3e5",
+              "on-surface-variant": "#44474c",
+              "on-tertiary-container": "#4f8ba5",
+              "primary": "#000000",
+              "surface-container-high": "#e6e8ea",
+              "on-secondary-fixed": "#1a1c1a",
+              "on-error-container": "#93000a"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 20;
+            font-size: 20px;
+            display: inline-block;
+            line-height: 1;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-primary-container">
+<!-- TopNavBar Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl">
+<div class="flex justify-between items-center w-full px-12 py-6 max-w-[1920px] mx-auto">
+<div class="text-xl font-light tracking-[0.2em] text-black dark:text-white">TROMSØ GALLERY</div>
+<div class="hidden md:flex gap-12 font-['Inter'] tracking-[0.1em] text-sm uppercase">
+<a class="text-slate-400 dark:text-slate-500 hover:text-black dark:hover:text-white transition-colors" href="#">Gallery</a>
+<a class="text-black dark:text-white border-b border-black dark:border-white pb-1" href="#">Shop</a>
+<a class="text-slate-400 dark:text-slate-500 hover:text-black dark:hover:text-white transition-colors" href="#">Custom</a>
+<a class="text-slate-400 dark:text-slate-500 hover:text-black dark:hover:text-white transition-colors" href="#">About</a>
+</div>
+<div class="flex items-center gap-6 text-black dark:text-white">
+<button class="hover:opacity-70 transition-opacity duration-300">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<button class="hover:opacity-70 transition-opacity duration-300">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="pt-32 min-h-screen">
+<!-- Header & Atmospheric Expansion Section -->
+<header class="max-w-[1920px] mx-auto px-12 mb-20">
+<div class="grid grid-cols-12 gap-8 items-end">
+<div class="col-span-12 md:col-span-6">
+<h1 class="text-[3.5rem] leading-none font-headline font-light tracking-[0.05em] text-primary uppercase">
+                        The Winter <br/> Collection
+                    </h1>
+</div>
+<div class="col-span-12 md:col-span-6 flex justify-end">
+<p class="max-w-md text-on-surface-variant font-light leading-relaxed text-right italic">
+                        "In the Arctic, light is not a constant; it is a guest that changes the architecture of the landscape every second."
+                    </p>
+</div>
+</div>
+</header>
+<!-- Filter Bar: Minimalist Utility -->
+<section class="max-w-[1920px] mx-auto px-12 mb-16">
+<div class="flex flex-wrap items-center justify-between gap-8 border-b border-outline-variant/20 pb-8">
+<div class="flex gap-10 overflow-x-auto hide-scrollbar">
+<button class="text-primary font-medium tracking-wider text-xs uppercase whitespace-nowrap">All Works</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors tracking-wider text-xs uppercase whitespace-nowrap">Aurora Borealis</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors tracking-wider text-xs uppercase whitespace-nowrap">Wildlife</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors tracking-wider text-xs uppercase whitespace-nowrap">Glacial Textures</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors tracking-wider text-xs uppercase whitespace-nowrap">Aerials</button>
+</div>
+<div class="flex gap-8 items-center">
+<div class="relative group">
+<button class="flex items-center gap-2 text-xs tracking-widest uppercase text-on-surface-variant group-hover:text-primary transition-colors">
+                            Size <span class="material-symbols-outlined text-[14px]">expand_more</span>
+</button>
+</div>
+<div class="relative group">
+<button class="flex items-center gap-2 text-xs tracking-widest uppercase text-on-surface-variant group-hover:text-primary transition-colors">
+                            Format <span class="material-symbols-outlined text-[14px]">expand_more</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Product Grid: High-Res 4-Column Asymmetric Layout -->
+<section class="max-w-[1920px] mx-auto px-12 pb-32">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-12 gap-y-24">
+<!-- Product Card 1 -->
+<div class="flex flex-col group cursor-pointer">
+<div class="relative overflow-hidden mb-8 aspect-[3/4] bg-surface-container">
+<img alt="The Silent Peak" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="dramatic snow-capped arctic mountain peak against a deep navy twilight sky with soft ethereal light reflecting on the ice" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcdkN6Rq7Ektcc6B6y-mYp9-qj9h_eTdJvLzMWwFtqxuR9QC2oPasEPajbQg6F2K3TRM7ZVDMsBtn1ttg4xAsaxXf088Qx7bvVYoqkYlMRyof7RrDg_oz-mYDCd70gFZuCCM1AAM4YkXeKSp1XPiX4RvhRmPSxDWMKpvKoE5PYVuO_pZLI2XGqGXKla2SaUlFvmSZLW9BAVUK1e2HJNK0fmWRGL7by12F2MaKCbbBk8odr04RdEyd5NxMw4r_OLn-lzxgC4-Uvkj8A"/>
+<!-- Hover Overlay -->
+<div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col items-center justify-center gap-4">
+<span class="bg-white/90 backdrop-blur px-6 py-3 text-[10px] tracking-[0.2em] uppercase font-medium text-black">Quick View</span>
+<span class="text-white text-lg font-light tracking-widest">€450.00</span>
+</div>
+<!-- Metadata Chip -->
+<div class="absolute bottom-4 left-4 bg-white/60 backdrop-blur-md px-3 py-1 rounded-sm">
+<span class="text-[8px] font-label tracking-widest uppercase text-black">69.6492° N, 18.9553° E</span>
+</div>
+</div>
+<div class="flex justify-between items-baseline">
+<h3 class="text-sm font-light tracking-[0.1em] uppercase text-black">The Silent Peak</h3>
+<p class="text-[10px] tracking-widest text-on-surface-variant uppercase">From €120</p>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="flex flex-col group cursor-pointer mt-12 lg:mt-0">
+<div class="relative overflow-hidden mb-8 aspect-[3/4] bg-surface-container">
+<img alt="Borealis Dance" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="vibrant green aurora borealis dancing across a starry arctic night sky above a dark silhouetted landscape" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIKpbVyBiiC5dWNZ6FhOW2JUldI96ibB5UMLwGcKXzLfMwV70wGP5nOzqpt-C3pOEAtTTusAlXB7cB3spw2bJDOo5akiZywuyn0gP-nLXb2WW_KsxD6zFBkYNYdFdaue4vQPt12EgJnUwL6ZG4eQkYGcfoVR4kU-p35QvKdJX7Ir82lncucMDVsqE2qJZrqLJpRa49joxVlFKBR684aWAZZchdIIrLWjdGmwR3auXQ594W0rRIE1XMdpBe8XGReUSOzZCUEXQdzETI"/>
+<div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col items-center justify-center gap-4">
+<span class="bg-white/90 backdrop-blur px-6 py-3 text-[10px] tracking-[0.2em] uppercase font-medium text-black">Quick View</span>
+<span class="text-white text-lg font-light tracking-widest">€580.00</span>
+</div>
+<div class="absolute bottom-4 left-4 bg-white/60 backdrop-blur-md px-3 py-1 rounded-sm">
+<span class="text-[8px] font-label tracking-widest uppercase text-black">ISO 1600 / f/2.8</span>
+</div>
+</div>
+<div class="flex justify-between items-baseline">
+<h3 class="text-sm font-light tracking-[0.1em] uppercase text-black">Borealis Dance</h3>
+<p class="text-[10px] tracking-widest text-on-surface-variant uppercase">From €180</p>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="flex flex-col group cursor-pointer">
+<div class="relative overflow-hidden mb-8 aspect-[3/4] bg-surface-container">
+<img alt="Arctic Fox study" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="close up portrait of a white arctic fox in the snow looking directly at camera with soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3TkjhiLBoNj8o5cix2j6esUdjITlBkbCFMQ8ZYwKjGd8-qfGwFQzIGR-oNXMO_Ju5mDqRgD6wlM0JZP-fblaQBWxS2G2eeIMja1S-Pe9MrCNtJpUFPKiePS9r71wRTkwnO5c0jF6r0qF1RDuY1ZhfaYmDpmW5YIzQ_d1tCOSPy2zJVsRdzfJsJnwnFHDYDuzTzPSQVsCIGflRtIhsm7T8BkSLXGlv1nerYLqN5VlxXrW4cvKDzKc1n77HpPyu7Y3vk_uJQ0XSOp-o"/>
+<div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col items-center justify-center gap-4">
+<span class="bg-white/90 backdrop-blur px-6 py-3 text-[10px] tracking-[0.2em] uppercase font-medium text-black">Quick View</span>
+<span class="text-white text-lg font-light tracking-widest">€320.00</span>
+</div>
+</div>
+<div class="flex justify-between items-baseline">
+<h3 class="text-sm font-light tracking-[0.1em] uppercase text-black">Glacial Shadow</h3>
+<p class="text-[10px] tracking-widest text-on-surface-variant uppercase">From €95</p>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="flex flex-col group cursor-pointer mt-12 lg:mt-0">
+<div class="relative overflow-hidden mb-8 aspect-[3/4] bg-surface-container">
+<img alt="Ice Crystal" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="abstract close-up of deep blue glacial ice with intricate air bubbles and cracks inside with dramatic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOx5eG-JFcGT_p7d5_TWB8IuFD0u3wg0m-x4tzPvgI6htEOb6C7AwEZFf_UwSTx7IWWVLa3G0Z8RixbUvjuK-d-pEr2kDBxqqdj8jtIXqEbnFT4phCUcNLXxztwcsSXf9P7rBy5asoCS7JnAWEYSlwFZwFFfOnL4Al-bvpC3uT6DoyKluIG3vhf3oDSR6NEA1EY7pZzSeXzOIRGsboD6DmJmypxEE5dy6TTqipn4rc5O3mSwaW2zBpB1A4Aro-wA6zZkfNbjr3LfVG"/>
+<div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col items-center justify-center gap-4">
+<span class="bg-white/90 backdrop-blur px-6 py-3 text-[10px] tracking-[0.2em] uppercase font-medium text-black">Quick View</span>
+<span class="text-white text-lg font-light tracking-widest">€410.00</span>
+</div>
+</div>
+<div class="flex justify-between items-baseline">
+<h3 class="text-sm font-light tracking-[0.1em] uppercase text-black">Frozen Depth</h3>
+<p class="text-[10px] tracking-widest text-on-surface-variant uppercase">From €140</p>
+</div>
+</div>
+<!-- Product Card 5 (Asymmetric Offset) -->
+<div class="flex flex-col group cursor-pointer lg:-mt-12">
+<div class="relative overflow-hidden mb-8 aspect-[3/4] bg-surface-container">
+<img alt="Midnight Sun" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="serene arctic landscape at midnight sun with golden light reflecting on calm dark waters and distant purple mountains" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkwpaD9B-QtSHQS8t_fZbNvw92cxurL5FHQIGyltCeyJvTTnetVtUiEkWD4eDT3IRWh1fb1svttgIGpffUGxv2A9ZbmTAsdSyH9Dj0ggMozk5D_FctupQzKd8FRGpY_JcRTxFcUCFWWMD6vFP_MQaoBmWed-RXLLePjkb8LxcKdZRRlh5Fd-kET2BJ_X2kdWYC_S4mvaQ-Cxb7SCXeHKcanTv5HeXDwJFD47dyPsfKljgucJYmF17nTAehy1jO15H9x_dVk6isqhxv"/>
+<div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col items-center justify-center gap-4">
+<span class="bg-white/90 backdrop-blur px-6 py-3 text-[10px] tracking-[0.2em] uppercase font-medium text-black">Quick View</span>
+<span class="text-white text-lg font-light tracking-widest">€620.00</span>
+</div>
+</div>
+<div class="flex justify-between items-baseline">
+<h3 class="text-sm font-light tracking-[0.1em] uppercase text-black">Midnight Bloom</h3>
+<p class="text-[10px] tracking-widest text-on-surface-variant uppercase">From €210</p>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="flex flex-col group cursor-pointer lg:mt-24">
+<div class="relative overflow-hidden mb-8 aspect-[3/4] bg-surface-container">
+<img alt="The Reindeer" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="silhouetted reindeer walking through deep snow during a blue-hour arctic twilight with soft hazy background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaa5Soq4HSwabzSFQ6c_ZFv9FbcDSMcrrRyiZyKz7P9eb65_8gUVIat1iHxrtStSTSnQel7gOdvfzBe2e9hiDxCo63FG_zVeu1BTk0XHr5VOK2J_kTuvF1NtM2eLK-yTA54E9Kxr-DqZ0mQS0vOthqOtofOR4YbQzfnp7OUZZUr-eZ2IldUhjZF7D5537o3B8LSHv1z_5QiaKjkY17mMlh00LjqebPvULccq2IZuhNtpRQu9xXS-oZZ9bBErrRun7Y8xAly-cFYl0R"/>
+<div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col items-center justify-center gap-4">
+<span class="bg-white/90 backdrop-blur px-6 py-3 text-[10px] tracking-[0.2em] uppercase font-medium text-black">Quick View</span>
+<span class="text-white text-lg font-light tracking-widest">€380.00</span>
+</div>
+</div>
+<div class="flex justify-between items-baseline">
+<h3 class="text-sm font-light tracking-[0.1em] uppercase text-black">The Wanderer</h3>
+<p class="text-[10px] tracking-widest text-on-surface-variant uppercase">From €115</p>
+</div>
+</div>
+<!-- Product Card 7 -->
+<div class="flex flex-col group cursor-pointer lg:mt-6">
+<div class="relative overflow-hidden mb-8 aspect-[3/4] bg-surface-container">
+<img alt="Snow storm" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="minimalist white on white arctic landscape during a snow storm with subtle gray textures of wind-blown snow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgqLPNSbOzh6o7jpSCFFXU8n922ycYA-K_IIobHHTA6aiPxjtkVSZyjcVyWxvD8zl53Dl_KLNT4osBpgvsoFrD7v57yiZRvRm2YWxFyMb50HcPKfHTsDfM5Qg1EQD5f2-hlTvocXjaN1yGtHndOy80to_c1oBwt8-78GEo92WDjApzYjOsaYz3MGU6wOE_YP4j5yZ3KQJ9EmnVQwScILtjmKRyJIoI7SlQ_MXaRKCA46_sitTBjtHSCQTXr10MmvxFjB60Rwq-zhb5"/>
+<div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col items-center justify-center gap-4">
+<span class="bg-white/90 backdrop-blur px-6 py-3 text-[10px] tracking-[0.2em] uppercase font-medium text-black">Quick View</span>
+<span class="text-white text-lg font-light tracking-widest">€450.00</span>
+</div>
+</div>
+<div class="flex justify-between items-baseline">
+<h3 class="text-sm font-light tracking-[0.1em] uppercase text-black">White Out</h3>
+<p class="text-[10px] tracking-widest text-on-surface-variant uppercase">From €130</p>
+</div>
+</div>
+<!-- Product Card 8 -->
+<div class="flex flex-col group cursor-pointer lg:-mt-16">
+<div class="relative overflow-hidden mb-8 aspect-[3/4] bg-surface-container">
+<img alt="Fisherman's Hut" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="red lofoten fisherman cabin standing on the edge of dark choppy arctic waters with rugged dark mountains behind" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBs7aiNLw6Fu4q0XJt46FXyIwYIj1OxcQNrbE7jGzRqQJ3zpY_zlcgpK-Qo_2VH32JWHH_fZE-5JiCvPHWnNifGJwSEWWCMPUS0FXTdkKSMrHuJu0R6iwcx0aed82mdLGwGsVg_S5h8l8R6v2KcY0nESs-GRO9vUbSkoEjPSs5hHGtpzEUuiaTQFAOYlvpbybb6-Trz-g6uRdmrP9EVHVwzA7WXCRWZVqNrFO44JfpdhAslRPAKZ2DLhsxhw5d2nenEgrXvLKjgcSOJ"/>
+<div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col items-center justify-center gap-4">
+<span class="bg-white/90 backdrop-blur px-6 py-3 text-[10px] tracking-[0.2em] uppercase font-medium text-black">Quick View</span>
+<span class="text-white text-lg font-light tracking-widest">€540.00</span>
+</div>
+</div>
+<div class="flex justify-between items-baseline">
+<h3 class="text-sm font-light tracking-[0.1em] uppercase text-black">Lofoten Red</h3>
+<p class="text-[10px] tracking-widest text-on-surface-variant uppercase">From €190</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Load More: Ghost Button -->
+<div class="flex justify-center mb-32">
+<button class="font-label text-xs tracking-[0.3em] uppercase text-primary border-b border-primary/20 pb-2 hover:border-primary transition-all duration-300">
+                Reveal More
+            </button>
+</div>
+</main>
+<!-- SideNavBar (Cart Drawer Simulation - Hidden by Default) -->
+<aside class="fixed right-0 h-full w-96 z-[60] translate-x-full transition-transform duration-500 ease-out bg-white dark:bg-slate-950 shadow-[-40px_0_40px_rgba(0,0,0,0.04)] flex flex-col p-10" id="cart-drawer">
+<div class="flex flex-col h-full">
+<div class="mb-12">
+<div class="flex justify-between items-start mb-2">
+<h2 class="text-lg font-bold tracking-tighter text-black dark:text-white">Your Selection</h2>
+<button class="material-symbols-outlined text-slate-400">close</button>
+</div>
+<p class="text-slate-400 dark:text-slate-600 font-['Inter'] tracking-wider text-[10px] uppercase">Arctic Curations</p>
+</div>
+<div class="flex-grow flex flex-col gap-10">
+<div class="flex items-center gap-4 opacity-50">
+<span class="material-symbols-outlined text-black dark:text-white font-medium" data-icon="shopping_cart">shopping_cart</span>
+<span class="text-xs tracking-widest uppercase font-medium">Cart</span>
+</div>
+<div class="flex items-center gap-4 text-slate-400 dark:text-slate-600">
+<span class="material-symbols-outlined" data-icon="list_alt">notes</span>
+<span class="text-xs tracking-widest uppercase">Summary</span>
+</div>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-lg text-xs tracking-widest uppercase font-medium hover:opacity-90 transition-opacity">
+                Proceed to Checkout
+            </button>
+</div>
+</aside>
+<!-- Footer -->
+<footer class="w-full mt-24 bg-slate-50 dark:bg-slate-900 pt-24 pb-12">
+<div class="max-w-[1920px] mx-auto px-12 flex flex-col items-center gap-8">
+<div class="text-sm font-black tracking-widest uppercase text-slate-900 dark:text-slate-100">TROMSØ GALLERY</div>
+<div class="flex gap-12 font-['Inter'] text-[0.6875rem] tracking-[0.05em] leading-relaxed uppercase">
+<a class="text-slate-500 dark:text-slate-400 hover:text-black dark:hover:text-white underline decoration-from-font underline-offset-4 transition-colors" href="#">Privacy</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-black dark:hover:text-white underline decoration-from-font underline-offset-4 transition-colors" href="#">Terms</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-black dark:hover:text-white underline decoration-from-font underline-offset-4 transition-colors" href="#">Shipping Info</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-black dark:hover:text-white underline decoration-from-font underline-offset-4 transition-colors" href="#">Wholesale</a>
+</div>
+<div class="mt-8 text-[0.6rem] tracking-[0.2em] text-slate-400 uppercase text-center max-w-sm leading-loose">
+                © 2024 TROMSØ GALLERY. PHOTOGRAPHY FROM THE EDGE OF THE WORLD.
+            </div>
+</div>
+</footer>
+</body></html>
